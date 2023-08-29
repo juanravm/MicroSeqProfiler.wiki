@@ -29,7 +29,6 @@ BiocManager::install(pkg)
 pkg <- c("ggplot2", "dplyr", "ape", "glue", "tidyr", "reshape2", "stringr")
 install.packages(pkg)
 ```
-It is remarkable 
 
 # PICRUSt2
 Similar to QIIME2 software, PICRUSt2 program requires a `conda` enviroment creation to run this software functions. PICRUSt2 installation process is better explained in the [PICRUSt2 official installation gide](https://github.com/picrust/picrust2/wiki/Installation). 
