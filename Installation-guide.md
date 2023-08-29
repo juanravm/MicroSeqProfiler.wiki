@@ -8,4 +8,28 @@ conda activate enviroment_name
 ```
 
 # R packages
+As this code depends on other R packages, installation process can be quite long and `devtools` and `BiocManager` packages are required for other packages installation.
 
+```
+Sys.setenv("R_REMOTES_NO_ERRORS_FROM_WARNINGS"=TRUE)
+
+if (!requireNamespace(c("BiocManager", "devtools"), quietly = TRUE))
+    install.packages(c("BiocManager", "devtools"))
+
+
+# Install devtools packages
+pkg <- c("cafferychen777/ggpicrust2", "pmartinezarbizu/pairwiseAdonis/pairwiseAdonis")
+devtools::install_github(pkg)
+
+# Install BiocManager packages
+pkg <- c("lefser", "decontam")
+BiocManager::install(pkg)
+
+# Install CRAN packages
+pkg <- c("ggplot2", "dplyr", "ape", "glue", "tidyr", "reshape2", "stringr")
+install.packages(pkg)
+```
+It is remarkable 
+
+# PICRUSt2
+Similar to QIIME2 software, PICRUSt2 program requires a `conda` enviroment creation to run this software functions. PICRUSt2 installation process is better explained in the [PICRUSt2 official installation gide](https://github.com/picrust/picrust2/wiki/Installation). 
