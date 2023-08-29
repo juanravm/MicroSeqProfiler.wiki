@@ -1,5 +1,5 @@
 
-# Home
+# MicroSeqProfiler
 _MicroSeqProfiler_ is a compilation of bioinformatic platforms and softwares to perform a full microbiome analysis starting from raw reads obtained by 16S rRNA sequencing. For this analysis, we developed a comprehensive pipeline divided in 9 different bash and R scripts carrying out the following steps:
 
 * **importQC**: This initial script imports raw sequencing reads to [QIIME2 software](https://qiime2.org/) artifact format and performs a quality control process to ensure the microbial characterization in the next steps. 
