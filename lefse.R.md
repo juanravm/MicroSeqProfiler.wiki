@@ -1,6 +1,6 @@
 # Linear Discriminant Analysis Effect Size (lefse.R)
 
-In this case, lefse.R script performs a pairwise LEfSe analysis to determine taxons whose differential abundance between two groups contribute to differentiate these classes. This analysis performs initially a Kruskal-Wallis and a Wilcoxon Rank-Sum test to determine differentially abundant taxa in the analysis. Then, it uses the Linear Discriminant Analysis to determine the effect caused by each taxa in the differentiation between both groups. This analysis, not only reveals differentially abundant microorganisms at different taxonomic levels, but also weights the effect of each taxon in the differentiation between studied groups.
+In this case, lefse.R script performs a pairwise LEfSe analysis to determine taxons whose differential abundance between two groups contribute to differentiate these classes. This analysis performs initially a Kruskal-Wallis and a Wilcoxon Rank-Sum test to determine differentially abundant taxa in the analysis. Then, it uses the Linear Discriminant Analysis to determine the effect caused by each taxa in the differentiation between both groups. This analysis, not only reveals differentially abundant microorganisms at different taxonomic levels, but also weights the effect of each taxon in the differentiation between studied groups. This analysis is carried out thanks to the [`lefser`](https://github.com/waldronlab/lefser) R package.
 
 As well as alpha and beta plot scripts, it is necesary to deactivate conda enviroment prior to execute lefse.R:
 ```
