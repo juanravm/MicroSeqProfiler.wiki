@@ -30,3 +30,5 @@ This script returns:
 * `OTU_filtered_seqs.qza` - A file with the representative chimera-filtered sequence of each OTU in QIIME2 artifact format
 * `OTU_filtered_table.qza` - A file with the filtered OTU counts in QIIME2 artifact format
 * `OTU_filtered_table.tsv` - A file with the filtered OTU counts in .tsv format
+
+This script also returns a `picrust2` directory with a `input` subdirectory preparing files for further analysis by `picrust2.sh` script. This directory will not be necessary if you are not running this script later.
