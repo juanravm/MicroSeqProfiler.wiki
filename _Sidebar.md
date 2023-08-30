@@ -1,5 +1,7 @@
 [MicroSeqProfiler](https://github.com/juanravm/MicroSeqProfiler/wiki)
 
+[Installation Guide](https://github.com/juanravm/MicroSeqProfiler/wiki/Installation-guide)
+
 Workflow Tutorial
 * [importQC.sh](https://github.com/juanravm/MicroSeqProfiler/wiki/importQC.sh)
 * [OTU_classifier.sh](https://github.com/juanravm/MicroSeqProfiler/wiki/OTU_classifier.sh)
