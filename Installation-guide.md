@@ -30,7 +30,7 @@ pkg <- c("ggplot2", "dplyr", "ape", "glue", "tidyr", "reshape2", "stringr")
 install.packages(pkg)
 ```
 
-In this case, for **alpha_plot**, **beta_plot** and **lefse** R scripts, conda qiime2 enviroment has to be deactivated (you must be in the base enviroment) with the following command:
+In this case, before running **alpha_plot**, **beta_plot** and **lefse** R scripts, conda qiime2 enviroment has to be deactivated (you must be in the base enviroment) with the following command:
 ```
 conda deactivate
 ```
