@@ -2,7 +2,7 @@
 
 After calculating diversity metrics, this two scripts performs Kruskal-Wallis statistical test in alpha diversity metrics and PERMANOVA statistical test in beta diversity metrics to determine if there are significant differences between metadata groups. This script returns a .csv format file with a table of the pairwise comparisons between groups and their significance. Finally, they make a boxplot for alpha diversity metrics and a PCoA plot for beta diversity metrics with [`ggplot2`](https://github.com/tidyverse/ggplot2) R package.
 
-It is necesary to deactivate conda enviroment prior to executing these scripts with the following command, as the R packages instalation must be performed in the base enviroment:
+It is necesary to deactivate qiime2 conda enviroment prior to execute these scripts with the following command, as the R packages instalation must be performed in the base enviroment:
 ```
 conda deactivate
 ```
