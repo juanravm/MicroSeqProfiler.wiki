@@ -30,5 +30,10 @@ pkg <- c("ggplot2", "dplyr", "ape", "glue", "tidyr", "reshape2", "stringr")
 install.packages(pkg)
 ```
 
+In this case, for **alpha_plot**, **beta_plot** and **lefse** R scripts, conda qiime2 enviroment has to be deactivated (you must be in the base enviroment) with the following command:
+```
+conda deactivate
+```
+
 # PICRUSt2
-Similar to QIIME2 software, PICRUSt2 program requires a `conda` enviroment creation to run this software functions. PICRUSt2 installation process is better explained in the [PICRUSt2 official installation gide](https://github.com/picrust/picrust2/wiki/Installation). 
+Similar to QIIME2 software, PICRUSt2 program requires a `conda` enviroment creation to run this software functions. PICRUSt2 installation process is fully explained in the [PICRUSt2 official installation gide](https://github.com/picrust/picrust2/wiki/Installation). 
