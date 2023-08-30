@@ -12,7 +12,6 @@ bash /file_path/OTU_classifier.sh \
 --r_primer GGACTACNVGGGTWTCTAAT \
 --class_seq /file_path/99_otus.fasta \
 --class_tax /file_path/99_otu_taxonomy.txt 
-
 ```
 In this code you must specify the next input variables:
 * `--QC_table` - QC-table.qza file path
