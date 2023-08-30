@@ -1,6 +1,6 @@
 # OTU classification and chimera filtering (OTU_classifier.sh)
 
-After importing and quality filtering this data, this script groups together reads with high sequence identity in clusters called OTUs (Operational Taxonomic Units). These OTUs are supposed to group reads coming from closely related species, depending on the identity threshold established for the study. It also eliminates chimeric reads and classify this OTUs to species phylogenetic level, identifying microorganisms by training a _machine learning_ model with 16S rRNA reference sequences.
+After importing and quality filtering this data, this script groups together reads with high sequence identity in clusters called OTUs (Operational Taxonomic Units). These OTUs are supposed to group reads coming from closely related species, depending on the identity threshold established for the study. It also eliminates chimeric reads and classify this OTUs to species phylogenetic level, identifying microorganisms by training a _machine learning_ model with 16S rRNA reference sequences. You can run this script as shown below:
 
 ```
 bash /file_path/OTU_classifier.sh \
