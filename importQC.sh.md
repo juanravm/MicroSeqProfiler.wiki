@@ -25,3 +25,5 @@ This script returns:
 * `QC-seq.qza` - A file with QC unique sequences in QIIME2 artifact format
 * `QC-table.qza` - A file with the counts of each unique sequence in QIIME2 artifact format
 * `QC-stats.qza` - A file with QC statistics in QIIME2 artifact format
+
+Make sure you are in your desired working directory in the terminal, as the output files will be placed in your current terminal location.
