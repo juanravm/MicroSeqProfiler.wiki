@@ -1,10 +1,10 @@
 # Metagenomic pathway differential activity analysis and graphical representation (picrust2_plot.R)
 
-Finally, after inferring on metagenomic composition with PICRUSt2, this script performs an ANOVA-like differential expression analysis through [`ALDEx2`](https://github.com/ggloor/ALDEx2_dev) tool with Benjamini-Hochberg (BH) p-values adjustment. Also, this tool generates two graphical visualizations:
+Finally, after inferring on metagenomic composition with PICRUSt2, this script performs an ANOVA-like differential expression analysis through [`ALDEx2`](https://github.com/ggloor/ALDEx2_dev) tool with Benjamini-Hochberg (BH) p-values adjustment. Also, this tool generates two graphical visualizations through [`ggpicrust2`](https://github.com/cafferychen777/ggpicrust2) package:
 * An errorbar visualization with significant metagenomic pathways between groups
 * A PCA visualization of the metagenomic pathways composition comparing groups
 
-As well as we did in the other R scripts, you must deactivate conda picrust enviroment to make this analysis in R:
+As well as we did in the other R scripts, you must deactivate conda picrust2 enviroment prior to make this analysis in R:
 ```
 conda deactivate
 ```
