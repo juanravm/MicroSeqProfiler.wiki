@@ -10,3 +10,4 @@ Workflow Tutorial
 * [alpha_plot.R and beta_plot.R](https://github.com/juanravm/MicroSeqProfiler/wiki/alpha_plot.R-and-beta_plot.R)
 * [lefse.R](https://github.com/juanravm/MicroSeqProfiler/wiki/lefse.R)
 * [picrust2.sh](https://github.com/juanravm/MicroSeqProfiler/wiki/picrust2.sh)
+* [picrust2_plot.R](https://github.com/juanravm/MicroSeqProfiler/wiki/picrust2_plot.R)
