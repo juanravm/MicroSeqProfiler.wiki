@@ -26,7 +26,7 @@ pkg <- c("lefser", "decontam")
 BiocManager::install(pkg)
 
 # Install CRAN packages
-pkg <- c("ggplot2", "dplyr", "ape", "glue", "tidyr", "reshape2", "stringr")
+pkg <- c("ggplot2", "dplyr", "ape", "glue", "tidyr", "reshape2", "stringr", "tibble", "readr", "tidyverse", "ggprism" , "patchwork", "MicrobiomeStat", "Maaslin2", "ggh4x", "GGally")
 install.packages(pkg)
 ```
 
