@@ -4,12 +4,12 @@ Once all the quality control process is completed, this script carries out an al
 
 ```
 bash /home/juanra/Escritorio/MicroSeqProfiler/code/diversity.sh \
---OTU_filtered_seqs /home/juanra/Escritorio/MICROBIOME/IgA_set2/GREEN/OTU_filtered_seqs.qza \
---OTU_table /home/juanra/Escritorio/MICROBIOME/IgA_set2/GREEN/decontam_OTU_table.qza \
---metadata_fp /home/juanra/Escritorio/MICROBIOME/IgA_set2/GREEN/METADATA_formatted.tsv \
---column Controls \
---pattern Yes \
---sampling 53000 \
+--OTU_filtered_seqs /file_path/OTU_filtered_seqs.qza \
+--OTU_table /file_path/decontam_OTU_table.qza \
+--metadata_fp /file_path/metadata.tsv \
+--column Comparison \
+--pattern Healthy \
+--sampling 10000 \
 --n_trees 5 \
 --cores 6
 ```
