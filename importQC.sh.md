@@ -1,6 +1,6 @@
 # Importing data and quality control (importQC.sh)
 
-The first script to run in this pipeline workflow is importQC.sh, which makes easier the raw data management and quality control (QC) in QIIME2 software. Prior to the use of this script, it is necessary to activate QIIME2 enviroment with `conda activate enviroment_name` command, as it uses QIIME2 internal commands. You can run this script as shown below:
+The first script to run in this pipeline workflow is importQC.sh, which makes easier the raw data management and quality control (QC) in QIIME2 software. Prior to the use of this script, it is necessary to activate QIIME2 enviroment with `conda activate qiime2` command, as it uses QIIME2 internal commands. You can run this script as shown below:
 
 ```
 bash /file_path/importQC.sh \
