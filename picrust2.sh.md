@@ -4,7 +4,7 @@ PICRUSt2 is a software that infer in the metagenomic composition of a microbial 
 
 You can run this script after having installed the conda enviroment following the [PICRUSt2 official Instalation Guide](https://github.com/picrust/picrust2/wiki/Installation) (we recommend install it from source) and activated it with:
 ```
-conda activate enviroment_name
+conda activate picrust2
 ```
 
 Then, you can carry out the analysis:
