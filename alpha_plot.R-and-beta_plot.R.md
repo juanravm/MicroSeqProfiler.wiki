@@ -16,7 +16,7 @@ Rscript /file_path/alpha_plot.R \
 --shannon_fp /file_path/diversity/alpha/shannon.tsv \
 --evenness_fp /file_path/diversity/alpha/evenness_pd.tsv \
 --faith_fp /file_path/diversity/alpha/faith_pd.tsv \
---metadata_fp /file_path/METADATA_formatted.tsv \
+--metadata_fp /file_path/metadata.tsv \
 --col Comparison \
 --output_dir /directory_path/diversity/alpha/Visualizations
 ```
