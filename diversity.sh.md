@@ -7,8 +7,8 @@ bash /file_path/diversity.sh \
 --OTU_filtered_seqs /file_path/OTU_filtered_seqs.qza \
 --OTU_table /file_path/decontam_OTU_table.qza \
 --metadata_fp /file_path/metadata.tsv \
---column Comparison \
---pattern Healthy \
+--column Controls \
+--pattern Yes \
 --sampling 10000 \
 --n_trees 5 \
 --cores 6
