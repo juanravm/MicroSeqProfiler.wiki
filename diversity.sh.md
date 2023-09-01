@@ -3,7 +3,7 @@
 Once all the quality control process is completed, this script carries out an alpha and beta diversity metric calculation using QIIME2 software. This software performs a phylogenetic tree construction by RAxML calculation prior to diversity analysis because some of the metrics are based on phylogenetic distance between species. This construction can take some time (from hours to weeks), depending on the number of samples, the number of species, etc. (Using a computational server is recommended). After the tree construction, the diversity analysis is performed, returning .tsv format files with the different diversity metrics calculated for each sample. You can run this script as shown below:
 
 ```
-bash /home/juanra/Escritorio/MicroSeqProfiler/code/diversity.sh \
+bash /file_path/diversity.sh \
 --OTU_filtered_seqs /file_path/OTU_filtered_seqs.qza \
 --OTU_table /file_path/decontam_OTU_table.qza \
 --metadata_fp /file_path/metadata.tsv \
