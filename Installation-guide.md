@@ -4,8 +4,10 @@ QIIME2 is a compilation of bioinformatic Python based softwares that works on a 
 It should be emphasised that QIIME2 conda enviroment must be activated before running the **importQC**, **OTU_classifier**, **OTU_decontam** and **diversity** scripts, as they use `qiime` commands implemented in this enviroment. 
 
 1. Download enviroment file and enviroment creation (check the latest QIIME2 package in [this link](https://qiime2.org/)):
+```
 wget https://data.qiime2.org/distro/core/qiime2-2023.7-py38-linux-conda.yml
 conda env create -n qiime2 --file qiime2-2023.7-py38-linux-conda.yml
+```
 
 For activating this enviroment use:
 
