@@ -23,7 +23,7 @@ In this code you must specify the next input variables:
 * `--class_seq` - Reference sequences in .fasta format to train a Naive Bayes taxonomic classifier 
 * `--class_tax` - Taxonomy associated to match taxa with these reference sequences
 
-Usually, for this type of analysis, QIIME2 recommends the use of [GreenGenes](http://ftp.microbio.me/greengenes_release/current/) or [Silva](https://www.arb-silva.de/download/archive/qiime) databases references sequences and taxonomy for your specific identity percentage.
+Usually, for this type of analysis, QIIME2 recommends the use of [GreenGenes](http://ftp.microbio.me/greengenes_release/current/) or [Silva](https://www.arb-silva.de/download/archive/qiime) databases references sequences and taxonomy for your specific identity percentage. In our [exampledata](https://drive.google.com/drive/folders/10HhEDj57BGYD3aDi5E_5vNvG5jb54V4Q?usp=drive_link), we used 99% identity clustered reference sequences and taxonomy from GreenGenes database. 
 
 This script returns:
 * `taxa_barplot.qzv` - A QIIME2 visualization with taxonomic composition of samples that can be displayed in [this link](https://view.qiime2.org/) or using `qiime tools view /file_path/taxa_barplot.qzv` command in terminal.
